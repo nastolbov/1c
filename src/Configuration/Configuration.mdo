@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass"
-                       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass">
   <uuid>00000000-0000-0000-0000-000000000001</uuid>
   <name>СборкаКомпьютеров</name>
   <synonym>
@@ -8,11 +7,9 @@
     <value>Сборка компьютеров</value>
   </synonym>
   <vendor>ЧГУ</vendor>
-  <version>1.0.0.1</version>
+  <version>1.0.0.2</version>
   <compatibilityMode>Version8_3_18</compatibilityMode>
   <defaultRunMode>ManagedApplication</defaultRunMode>
-  <useManagedFormInOrdinaryApplication>true</useManagedFormInOrdinaryApplication>
-  <useOrdinaryFormInManagedApplication>false</useOrdinaryFormInManagedApplication>
   <defaultLanguage>Language.Русский</defaultLanguage>
 
   <catalogs>Catalog.Клиенты</catalogs>
@@ -25,16 +22,7 @@
   <enums>Enum.РезультатТестирования</enums>
 
   <documents>Document.ЗаказКлиента</documents>
-  <documents>Document.ЗаявкаНаКомплектующие</documents>
-  <documents>Document.ПоступлениеКомплектующих</documents>
-  <documents>Document.ПередачаВСборку</documents>
-  <documents>Document.АктСборки</documents>
-  <documents>Document.АктТестирования</documents>
-  <documents>Document.ПриходнаяНакладная</documents>
   <documents>Document.ВыдачаКлиенту</documents>
-
-  <accumulationRegisters>AccumulationRegister.ОстаткиКомплектующих</accumulationRegisters>
-  <accumulationRegisters>AccumulationRegister.ОстаткиГотовыхКомпьютеров</accumulationRegisters>
 
   <languages>
     <uuid>00000000-0000-0000-0000-000000000002</uuid>
