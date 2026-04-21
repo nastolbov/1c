@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass">
+  <uuid>10000000-0004-0004-0004-000000000001</uuid>
+  <name>Склады</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склады</value>
+  </synonym>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+
+  <attributes>
+    <uuid>10000000-0004-0004-0004-000000000011</uuid>
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>10000000-0004-0004-0004-000000000012</uuid>
+    <name>Адрес</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес</value>
+    </synonym>
+    <type>
+      <types>xs:string</types>
+      <stringQualifiers>
+        <length>200</length>
+        <allowedLength>Variable</allowedLength>
+      </stringQualifiers>
+    </type>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass">
+  <uuid>20000000-0001-0001-0001-000000000001</uuid>
+  <name>СтатусЗаказа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус заказа</value>
+  </synonym>
+
+  <enumValues>
+    <uuid>20000000-0001-0001-0001-000000000011</uuid>
+    <name>Новый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Новый</value>
+    </synonym>
+  </enumValues>
+
+  <enumValues>
+    <uuid>20000000-0001-0001-0001-000000000012</uuid>
+    <name>ОжиданиеКомплектующих</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ожидание комплектующих</value>
+    </synonym>
+  </enumValues>
+
+  <enumValues>
+    <uuid>20000000-0001-0001-0001-000000000013</uuid>
+    <name>КомплектующиеПолучены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комплектующие получены</value>
+    </synonym>
+  </enumValues>
+
+  <enumValues>
+    <uuid>20000000-0001-0001-0001-000000000014</uuid>
+    <name>ВСборке</name>
+    <synonym>
+      <key>ru</key>
+      <value>В сборке</value>
+    </synonym>
+  </enumValues>
+
+  <enumValues>
+    <uuid>20000000-0001-0001-0001-000000000015</uuid>
+    <name>НаТестировании</name>
+    <synonym>
+      <key>ru</key>
+      <value>На тестировании</value>
+    </synonym>
+  </enumValues>
+
+  <enumValues>
+    <uuid>20000000-0001-0001-0001-000000000016</uuid>
+    <name>ТестированиеНеПройдено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тестирование не пройдено</value>
+    </synonym>
+  </enumValues>
+
+  <enumValues>
+    <uuid>20000000-0001-0001-0001-000000000017</uuid>
+    <name>НаСкладе</name>
+    <synonym>
+      <key>ru</key>
+      <value>На складе</value>
+    </synonym>
+  </enumValues>
+
+  <enumValues>
+    <uuid>20000000-0001-0001-0001-000000000018</uuid>
+    <name>Выдан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выдан клиенту</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

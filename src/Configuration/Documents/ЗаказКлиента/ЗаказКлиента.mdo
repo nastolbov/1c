@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass">
+  <uuid>30000000-0001-0001-0001-000000000001</uuid>
+  <name>ЗаказКлиента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заказ клиента</value>
+  </synonym>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <numberPeriodicity>Year</numberPeriodicity>
+  <postingAllowed>false</postingAllowed>
+
+  <attributes>
+    <uuid>30000000-0001-0001-0001-000000000011</uuid>
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Клиенты</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>30000000-0001-0001-0001-000000000012</uuid>
+    <name>МенеджерПоРаботеСКлиентами</name>
+    <synonym>
+      <key>ru</key>
+      <value>Менеджер по работе с клиентами</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>30000000-0001-0001-0001-000000000013</uuid>
+    <name>МенеджерПоСборке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Менеджер по сборке</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>30000000-0001-0001-0001-000000000014</uuid>
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусЗаказа</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>30000000-0001-0001-0001-000000000015</uuid>
+    <name>ПланируемаяДатаГотовности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Планируемая дата готовности</value>
+    </synonym>
+    <type>
+      <types>xs:dateTime</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>30000000-0001-0001-0001-000000000016</uuid>
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>xs:string</types>
+      <stringQualifiers>
+        <length>500</length>
+        <allowedLength>Variable</allowedLength>
+      </stringQualifiers>
+    </type>
+  </attributes>
+
+  <tabularSections>
+    <uuid>30000000-0001-0001-0001-000000000021</uuid>
+    <name>Состав</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав заказа</value>
+    </synonym>
+    <attributes>
+      <uuid>30000000-0001-0001-0001-000000000022</uuid>
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+    </attributes>
+    <attributes>
+      <uuid>30000000-0001-0001-0001-000000000023</uuid>
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>xs:decimal</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <allowedSign>Any</allowedSign>
+        </numberQualifiers>
+      </type>
+    </attributes>
+    <attributes>
+      <uuid>30000000-0001-0001-0001-000000000024</uuid>
+      <name>Примечание</name>
+      <synonym>
+        <key>ru</key>
+        <value>Примечание</value>
+      </synonym>
+      <type>
+        <types>xs:string</types>
+        <stringQualifiers>
+          <length>200</length>
+          <allowedLength>Variable</allowedLength>
+        </stringQualifiers>
+      </type>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass">
+  <uuid>10000000-0002-0002-0002-000000000001</uuid>
+  <name>Номенклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+
+  <attributes>
+    <uuid>10000000-0002-0002-0002-000000000011</uuid>
+    <name>ТипНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип номенклатуры</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипНоменклатуры</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>10000000-0002-0002-0002-000000000012</uuid>
+    <name>ЕдиницаИзмерения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Единица измерения</value>
+    </synonym>
+    <type>
+      <types>xs:string</types>
+      <stringQualifiers>
+        <length>10</length>
+        <allowedLength>Variable</allowedLength>
+      </stringQualifiers>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>10000000-0002-0002-0002-000000000013</uuid>
+    <name>ЦенаЗакупки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена закупки</value>
+    </synonym>
+    <type>
+      <types>xs:decimal</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <allowedSign>Any</allowedSign>
+      </numberQualifiers>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>10000000-0002-0002-0002-000000000014</uuid>
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>xs:string</types>
+      <stringQualifiers>
+        <length>300</length>
+        <allowedLength>Variable</allowedLength>
+      </stringQualifiers>
+    </type>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass">
+  <uuid>20000000-0002-0002-0002-000000000001</uuid>
+  <name>ТипНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип номенклатуры</value>
+  </synonym>
+
+  <enumValues>
+    <uuid>20000000-0002-0002-0002-000000000011</uuid>
+    <name>Комплектующее</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комплектующее</value>
+    </synonym>
+  </enumValues>
+
+  <enumValues>
+    <uuid>20000000-0002-0002-0002-000000000012</uuid>
+    <name>ГотовыйКомпьютер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Готовый компьютер</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

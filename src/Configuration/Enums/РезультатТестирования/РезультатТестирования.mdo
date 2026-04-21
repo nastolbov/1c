@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass">
+  <uuid>20000000-0003-0003-0003-000000000001</uuid>
+  <name>РезультатТестирования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Результат тестирования</value>
+  </synonym>
+
+  <enumValues>
+    <uuid>20000000-0003-0003-0003-000000000011</uuid>
+    <name>Пройдено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тестирование пройдено</value>
+    </synonym>
+  </enumValues>
+
+  <enumValues>
+    <uuid>20000000-0003-0003-0003-000000000012</uuid>
+    <name>НеПройдено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тестирование не пройдено</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

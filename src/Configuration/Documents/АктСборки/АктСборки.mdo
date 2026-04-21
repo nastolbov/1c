@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass">
+  <uuid>30000000-0005-0005-0005-000000000001</uuid>
+  <name>АктСборки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Акт сборки компьютера</value>
+  </synonym>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <numberPeriodicity>Year</numberPeriodicity>
+  <postingAllowed>false</postingAllowed>
+
+  <attributes>
+    <uuid>30000000-0005-0005-0005-000000000011</uuid>
+    <name>ЗаказОснование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказ (основание)</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаказКлиента</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>30000000-0005-0005-0005-000000000012</uuid>
+    <name>ПередачаВСборкуОснование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Передача в сборку (основание)</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ПередачаВСборку</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>30000000-0005-0005-0005-000000000013</uuid>
+    <name>ИнженерПоСборке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инженер по сборке</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>30000000-0005-0005-0005-000000000014</uuid>
+    <name>НомерКомпьютера</name>
+    <synonym>
+      <key>ru</key>
+      <value>Серийный номер компьютера</value>
+    </synonym>
+    <type>
+      <types>xs:string</types>
+      <stringQualifiers>
+        <length>50</length>
+        <allowedLength>Variable</allowedLength>
+      </stringQualifiers>
+    </type>
+  </attributes>
+
+  <attributes>
+    <uuid>30000000-0005-0005-0005-000000000015</uuid>
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>xs:string</types>
+      <stringQualifiers>
+        <length>500</length>
+        <allowedLength>Variable</allowedLength>
+      </stringQualifiers>
+    </type>
+  </attributes>
+
+  <tabularSections>
+    <uuid>30000000-0005-0005-0005-000000000021</uuid>
+    <name>УстановленныеКомплектующие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Установленные комплектующие</value>
+    </synonym>
+    <attributes>
+      <uuid>30000000-0005-0005-0005-000000000022</uuid>
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+    </attributes>
+    <attributes>
+      <uuid>30000000-0005-0005-0005-000000000023</uuid>
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>xs:decimal</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <allowedSign>Any</allowedSign>
+        </numberQualifiers>
+      </type>
+    </attributes>
+    <attributes>
+      <uuid>30000000-0005-0005-0005-000000000024</uuid>
+      <name>СерийныйНомер</name>
+      <synonym>
+        <key>ru</key>
+        <value>Серийный номер</value>
+      </synonym>
+      <type>
+        <types>xs:string</types>
+        <stringQualifiers>
+          <length>50</length>
+          <allowedLength>Variable</allowedLength>
+        </stringQualifiers>
+      </type>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>
